@@ -95,3 +95,62 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+
+<!-- our shesheild project -->
+# SheShield - Women's Safety App
+
+## Project Description
+
+SheShield is an AI-powered women's safety and justice support platform designed to provide immediate assistance and support in emergency situations. The app features a prominent SOS button, AI chatbot guidance, anonymous reporting capabilities, and access to essential support services including medical help, legal aid, and psychological counseling.
+
+## Style Guide
+
+### Brand Colors
+- Primary: #FF4081 (Pink - Empowerment & Confidence)
+- Secondary: #7C4DFF (Purple - Trust & Support)
+- Accent: #FF5252 (Red - Urgency & Action)
+- Background: #FFFFFF (White)
+- Surface: #F5F5F5 (Light Gray)
+- Text: #333333 (Dark Gray)
+- Text Secondary: #666666 (Medium Gray)
+
+### Theme and Color Scheme
+The design system for SheShield is crafted to balance empowerment, trust, and immediate accessibility. The color palette combines strong, confident colors with a sense of safety and support. Pink and purple tones symbolize femininity and strength, while maintaining a professional and serious approach to personal safety.
+
+### Spacing
+- Border Radius: rounded-xl
+- Padding: p-4
+- Margin: m-3
+
+### Typography
+- Primary Font: System default (clean, readable)
+- Font Weights: Regular, Medium, Bold
+- Text Sizes: Standard mobile hierarchy
+
+## Features
+
+### Core Features
+1. *SOS Button*: One-tap emergency alert system that sends instant notifications to trusted contacts and authorities
+2. *AI Chatbot (SheBot)*: 24/7 AI-powered guidance for safety tips and step-by-step assistance
+3. *Anonymous Reporting*: Secure incident reporting without revealing identity
+4. *Support Hub*: One-stop access to medical help, legal aid, and psychological counseling
+5. *Evidence Locker*: Secure, encrypted storage for photos, audio, and text evidence
+6. *Safehouse Finder*: Locate nearby verified safe houses or shelters
+
+### UI/UX Features
+- Clean, intuitive interface designed for users under stress
+- Multilingual support capabilities
+- Accessibility-first design principles
+- Offline emergency SMS functionality
+- Real-time location tracking with continuous updates
+
+## Technologies Used
+- React Native for cross-platform mobile development
+- NativeWind for styling (Tailwind CSS for React Native)
+- Lucide React Native for icons
+- Expo for development environment
+
+## Installation Instructions
+
+1. Clone the repository:
